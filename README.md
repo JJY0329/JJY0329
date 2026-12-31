@@ -19,4 +19,5 @@ I'm interested in Artificial Intelligence.
 
 ### Contact
 
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=7M65zFgAAAAJ&hl=en)
 [![Gmail](https://img.shields.io/badge/changsh2000@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:changsh2000@gmail.com)
