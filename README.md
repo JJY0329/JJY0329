@@ -2,12 +2,16 @@
 
 I'm interested in Artificial Intelligence.
 
-### Education
+## Education
 
-- **Korea University**, M.S. in Artificial Intelligence (Mar 2025 – Feb 2027, expected)
-- **Dongguk University**, B.S. in Industrial and Systems Engineering, Double Major in Data Science (Mar 2019 – Feb 2025)
+**M.S. | Korea University, Seoul, South Korea (2025.03-2027.02, Expected)**
+- **Major:** Artificial Intelligence
 
-### Skills
+**B.S. | Dongguk University, Seoul, South Korea (2019.03-2025.02)**
+- **Major:** Industrial and Systems Engineering
+- **Double Major:** Data Science
+
+## Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
@@ -17,7 +21,7 @@ I'm interested in Artificial Intelligence.
 ![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat-square&logo=vllm&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-### Contact
+## Contact
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=7M65zFgAAAAJ&hl=en)
 [![Gmail](https://img.shields.io/badge/changsh2000@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:changsh2000@gmail.com)
