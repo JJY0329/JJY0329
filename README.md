@@ -4,12 +4,12 @@ I'm interested in Artificial Intelligence.
 
 ## Education
 
-**M.S. | Korea University, Seoul, South Korea (2025.03-2027.02, Expected)**
+**M.S. | Korea University, Seoul, South Korea (2025.03-2027.02)**
 - **Major:** Artificial Intelligence
 
 **B.S. | Dongguk University, Seoul, South Korea (2019.03-2025.02)**
 - **Major:** Industrial and Systems Engineering
-- **Double Major:** Data Science
+- **Double Major:** Data Science Software
 
 ## Skills
 
