@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I'm Jaeyong Chang 👋
 
-<!--
-**JJY0329/JJY0329** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in Artificial Intelligence.
 
-Here are some ideas to get you started:
+### Education
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Korea University**, M.S. in Artificial Intelligence (Mar 2025 – Feb 2027, expected)
+- **Dongguk University**, B.S. in Industrial and Systems Engineering, Double Major in Data Science (Mar 2019 – Feb 2025)
+
+### Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![PyTorch Geometric](https://img.shields.io/badge/PyG-3C2179?style=flat-square&logo=pyg&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat-square&logo=vllm&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+### Contact
+
+[![Gmail](https://img.shields.io/badge/changsh2000@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:changsh2000@gmail.com)
